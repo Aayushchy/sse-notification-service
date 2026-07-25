@@ -1,0 +1,38 @@
+server:
+  port: 8080
+
+app:
+  polling:
+    interval: 2s
+    overall-timeout: 60s
+    mock-third-party-url: "http://localhost:8080/mock/status"
+    webclient:
+      connect-timeout: 3s
+      response-timeout: 5s
+      max-connections: 500
+      max-idle-time: 20s
+      max-life-time: 60s
+      max-retry-attempts: 3
+      backoff-first-attempt: 500ms
+  sse:
+    heartbeat-interval: 20s
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "health,info,metrics,prometheus"
+  endpoint:
+    health:
+      show-details: always
+  metrics:
+    export:
+      prometheus:
+        enabled: true
+
+logging:
+  level:
+    root: INFO
+    com.example.sse: DEBUG
+    reactor.netty.http.client: INFO
+    org.springframework.web.reactive: INFO

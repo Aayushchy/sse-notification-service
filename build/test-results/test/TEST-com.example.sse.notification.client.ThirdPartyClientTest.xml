@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.sse.notification.client.ThirdPartyClientTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-07-25T08:12:56.647Z" hostname="Aayushs-MacBook-Pro.local" time="0.285">
+  <properties/>
+  <testcase name="fetchStatus_returnsPendingResponse()" classname="com.example.sse.notification.client.ThirdPartyClientTest" time="0.274"/>
+  <testcase name="fetchStatus_returns404_throwsThirdPartyNotFoundException()" classname="com.example.sse.notification.client.ThirdPartyClientTest" time="0.007"/>
+  <testcase name="fetchStatus_returnsSuccessResponse()" classname="com.example.sse.notification.client.ThirdPartyClientTest" time="0.004"/>
+  <system-out><![CDATA[13:57:56.838 [Test worker] ERROR io.netty.resolver.dns.DnsServerAddressStreamProviders -- Unable to load io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'. Use DEBUG level to see the full stack: java.lang.UnsatisfiedLinkError: failed to load the required native library
+13:57:56.925 [reactor-http-nio-3] WARN com.example.sse.notification.client.ThirdPartyClient -- [Thread: reactor-http-nio-3] Third-party returned 404 for requestId: req-404
+13:57:56.928 [reactor-http-nio-3] ERROR com.example.sse.notification.client.ThirdPartyClient -- [Thread: reactor-http-nio-3] Error fetching third-party status for requestId: req-404: Request ID not found in third-party service: req-404
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

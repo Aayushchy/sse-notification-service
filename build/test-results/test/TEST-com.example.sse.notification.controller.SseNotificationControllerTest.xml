@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.sse.notification.controller.SseNotificationControllerTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-07-25T08:12:56.935Z" hostname="Aayushs-MacBook-Pro.local" time="0.612">
+  <properties/>
+  <testcase name="subscribe_returnsSseStream_andEmitsCompletedEvent()" classname="com.example.sse.notification.controller.SseNotificationControllerTest" time="0.033"/>
+  <system-out><![CDATA[13:57:56.950 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.sse.notification.controller.SseNotificationControllerTest]: SseNotificationControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:57:56.985 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.sse.notification.SseNotificationApplication for test class com.example.sse.notification.controller.SseNotificationControllerTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.3)
+
+2026-07-25T13:57:57.097+05:45  INFO 14091 --- [    Test worker] c.e.s.n.c.SseNotificationControllerTest  : Starting SseNotificationControllerTest using Java 21.0.10 with PID 14091 (started by aayushkumarchaudharyengineering in /Users/aayushkumarchaudharyengineering/Documents/esewa/Other Projects/antigravity/server-sent-event)
+2026-07-25T13:57:57.097+05:45 DEBUG 14091 --- [    Test worker] c.e.s.n.c.SseNotificationControllerTest  : Running with Spring Boot v3.4.3, Spring v6.2.3
+2026-07-25T13:57:57.098+05:45  INFO 14091 --- [    Test worker] c.e.s.n.c.SseNotificationControllerTest  : No active profile set, falling back to 1 default profile: "default"
+2026-07-25T13:57:57.415+05:45 DEBUG 14091 --- [    Test worker] s.w.r.r.m.a.RequestMappingHandlerMapping : 4 mappings in 'requestMappingHandlerMapping'
+2026-07-25T13:57:57.418+05:45 DEBUG 14091 --- [    Test worker] o.s.w.r.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-07-25T13:57:57.444+05:45  INFO 14091 --- [    Test worker] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2026-07-25T13:57:57.455+05:45 DEBUG 14091 --- [    Test worker] o.s.w.r.r.m.a.ControllerMethodResolver   : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 @ExceptionHandler
+2026-07-25T13:57:57.506+05:45  INFO 14091 --- [    Test worker] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 53069 (http)
+2026-07-25T13:57:57.513+05:45  INFO 14091 --- [    Test worker] c.e.s.n.c.SseNotificationControllerTest  : Started SseNotificationControllerTest in 0.501 seconds (process running for 1.897)
+2026-07-25T13:57:57.518+05:45 DEBUG 14091 --- [    Test worker] o.s.w.r.f.client.ExchangeFunctions       : [2fca9fae] HTTP GET /subscribe/test-sse-1
+2026-07-25T13:57:57.525+05:45 DEBUG 14091 --- [     parallel-7] s.w.r.r.m.a.RequestMappingHandlerMapping : [5236b9f3] Mapped to com.example.sse.notification.controller.SseNotificationController#subscribe(String)
+2026-07-25T13:57:57.530+05:45  INFO 14091 --- [     parallel-7] c.e.s.n.c.SseNotificationController      : [Thread: parallel-7] GET /subscribe/test-sse-1 request received
+2026-07-25T13:57:57.530+05:45  INFO 14091 --- [     parallel-7] c.e.s.n.service.SseNotificationService   : [Thread: parallel-7] Initiating SSE subscription for requestId: test-sse-1
+2026-07-25T13:57:57.531+05:45 DEBUG 14091 --- [     parallel-7] o.s.w.r.r.m.a.ResponseBodyResultHandler  : [5236b9f3] Using 'text/event-stream' given [text/event-stream] and supported [text/event-stream]
+2026-07-25T13:57:57.531+05:45 DEBUG 14091 --- [     parallel-7] o.s.w.r.r.m.a.ResponseBodyResultHandler  : [5236b9f3] 0..N [org.springframework.http.codec.ServerSentEvent<com.example.sse.notification.dto.SseEventPayload>]
+2026-07-25T13:57:57.534+05:45  INFO 14091 --- [     parallel-7] c.e.s.n.service.SseNotificationService   : [Thread: parallel-7] SSE stream for requestId: test-sse-1 closed with signal: onComplete. Active subscribers count: 0
+2026-07-25T13:57:57.535+05:45 DEBUG 14091 --- [     parallel-7] o.s.w.r.f.client.ExchangeFunctions       : [2fca9fae] [1c3cf450] Response 200 OK
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

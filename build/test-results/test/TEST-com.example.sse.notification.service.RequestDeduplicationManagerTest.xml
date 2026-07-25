@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.sse.notification.service.RequestDeduplicationManagerTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-07-25T08:12:57.548Z" hostname="Aayushs-MacBook-Pro.local" time="0.012">
+  <properties/>
+  <testcase name="getOrCreateSharedStream_deduplicatesUpstreamPollingCalls()" classname="com.example.sse.notification.service.RequestDeduplicationManagerTest" time="0.012"/>
+  <system-out><![CDATA[2026-07-25T13:57:57.557+05:45  INFO 14091 --- [    Test worker] c.e.s.n.s.RequestDeduplicationManager    : [Thread: Test worker] Initializing NEW shared polling stream for requestId: shared-req-1
+2026-07-25T13:57:57.559+05:45  INFO 14091 --- [    Test worker] c.e.s.n.s.RequestDeduplicationManager    : [Thread: Test worker] Client subscribed to requestId: shared-req-1. Current active subscribers for this requestId: 1
+2026-07-25T13:57:57.560+05:45  INFO 14091 --- [    Test worker] c.e.s.n.s.RequestDeduplicationManager    : [Thread: Test worker] Client subscribed to requestId: shared-req-1. Current active subscribers for this requestId: 2
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
